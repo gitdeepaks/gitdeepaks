@@ -1,62 +1,69 @@
 # Hey, I'm Deepak Sankhyan 👋
 
-**Senior Full Stack AI Engineer** — 7+ years shipping production React apps, AI SaaS products, and component systems that scale.
+**Senior Full Stack AI Engineer building agentic AI in TypeScript.** 7+ years shipping production React apps, and for the last year, AI agents and AI SaaS products end to end.
 
-I care deeply about **JavaScript/TypeScript**, **React architecture**, and building things that actually work in production. Currently building full GenAI SaaS products — from terminal AI agents to multi-LLM chat apps to form builder platforms.
+I build agents that hold up in production: bounded tool loops, human-in-the-loop guardrails, durable state, memory, and cost controls, on top of a solid **TypeScript / React / Node.js** stack.
 
 ---
 
-## 🚀 What I've Shipped
+## 🤖 Agentic AI I've Built
 
-| Project | What it is | Stack | Live |
+| Project | What it is | Agentic parts | Live |
 |---|---|---|---|
-| [NewCode](https://newcodecli.in) | Terminal-native AI coding agent | Bun · Hono · Vercel AI SDK 6 · Clerk · Polar · PostgreSQL · React 19 · OpenTUI | [newcodecli.in](https://newcodecli.in) |
-| [AIChatWave](https://aichatwave.in) | Multi-LLM chat SaaS with long-term memory | Next.js 16 · LangGraph · pgvector · AI SDK 6 · Better Auth · Polar · Drizzle | [aichatwave.in](https://aichatwave.in) |
-| [NewForm](https://newform.in) | Typeform-style form builder SaaS | Next.js · Express · tRPC · Drizzle · PostgreSQL · Turborepo · Zod | [newform.in](https://newform.in) |
+| [NewCode](https://newcodecli.in) | Terminal-native AI coding agent | Agent loop over filesystem tools · **plan mode** (agent proposes a change set before it can write) · model routing across Claude, GPT, Gemini · per-request token metering with credit checks before a run | [newcodecli.in](https://newcodecli.in) |
+| [AIChatWave](https://aichatwave.in) | Multi-LLM chat with long-term memory | **LangGraph** agents with PostgreSQL checkpointing (runs resume after restarts) · pgvector memory written in parallel with generation · generative-UI tool cards | [aichatwave.in](https://aichatwave.in) |
+| [Open Agent SDK](https://www.npmjs.com/package/@deepaksankhyan91/open-agent-sdk) | Provider-neutral agent SDK for TypeScript, on npm | OpenAI Responses + Anthropic Messages adapters · native streaming · runtime-validated tools · bounded tool loops · retries, cancellation, normalized errors and usage | [npm](https://www.npmjs.com/package/@deepaksankhyan91/open-agent-sdk) · [source](https://github.com/gitdeepaks/custom-agent-sdk) |
+| [NewForm](https://newform.in) | Typeform-style form builder SaaS | End-to-end type safety with tRPC + Zod across a Turborepo monorepo | [newform.in](https://newform.in) |
+
+## 🌱 Open Source
+
+- **Vercel AI SDK:** diagnosed a bug where disabled thinking was never sent for Claude on Amazon Bedrock, so the model kept reasoning and spending tokens. Opened [PR #23945](https://github.com/vercel/ai/pull/23945); the fix shipped upstream in [#24080](https://github.com/vercel/ai/pull/24080).
 
 ---
 
 ## 🛠 What I Work With
 
-**Frontend (my home)**
-React.js · Next.js · TypeScript · JavaScript ES6+ · React Native · Tailwind CSS · CSS-in-JS · Zustand
+**Agentic AI**
+AI agents and tool calling · LangGraph · LangChain.js · Vercel AI SDK · OpenAI · Anthropic Claude · Google Gemini · AWS Bedrock · RAG · pgvector and embeddings · long-term memory · human-in-the-loop guardrails · token and cost control · streaming
 
-**AI / GenAI**
-Vercel AI SDK 6 · LangChain.js · LangGraph · OpenAI (GPT-5.5/5.4) · Anthropic Claude (4.6/4.7) · Google Gemini · Prompt Engineering · RAG · Tool Calling · pgvector · Long-term Memory
+**Frontend**
+React.js · Next.js · TypeScript · JavaScript · React Native · Tailwind CSS · CSS-in-JS · Zustand
 
 **Backend & Infrastructure**
-Node.js · Express.js · Hono · tRPC · PostgreSQL · MongoDB · Drizzle ORM · Prisma · REST APIs · AWS · Docker · CI/CD · Turborepo · Bun
+Node.js · Express · Hono · tRPC · REST APIs · PostgreSQL · MongoDB · Drizzle ORM · Prisma · Zod · AWS · Docker · CI/CD · Turborepo · Bun
 
 **Auth & Billing**
-Clerk · Better Auth · OAuth 2.0 · PKCE · Polar (subscriptions · credits · usage metering)
+Clerk · Better Auth · OAuth 2.0 / PKCE · Polar (subscriptions · credits · usage metering)
+
+**AI dev tools**
+Claude Code · Cursor. I design the architecture, let the agent draft, and review every change.
 
 ---
 
 ## 💡 What I'm About
 
-- **AI-first products** — building real SaaS with LLMs, agents, memory, and billing — not just demos
-- **Frontend architecture** — component design, custom hooks, scalable state management
-- **End-to-end ownership** — from idea to deployment, auth, billing, and CI/CD
-- **Code teams can maintain** — led teams, reviewed code, felt the pain of bad abstractions
-- **Shipping** — ideas are cheap, deployed products are not
+- **Agents that survive production:** guardrails, durable state, observability of cost, not just demos
+- **End-to-end ownership:** from idea to deployment, auth, billing and CI/CD
+- **Type safety as a habit:** strict types, no `as any`, schema changes that fail at compile time
+- **Code teams can maintain:** led teams, reviewed code, felt the pain of bad abstractions
 
 ---
 
 ## 💼 Experience Highlights
 
-**Freelance Full Stack AI Engineer** *(Sep 2025 – Present)*
-Independently shipping production AI SaaS products — NewCode, AIChatWave, NewForm — all live with real users, billing, and auth.
+**Independent AI Product Engineer** *(Sep 2025 – Present)*
+Built and shipped NewCode, AIChatWave and NewForm end to end, live in production with auth, billing and usage metering, and published Open Agent SDK.
 
-**Tech Lead @ Cognizant** *(3.5 yrs)*
-SME for React.js across multiple teams. Drove architecture decisions, built form systems, SPAs, component libraries. Upskilled 10+ engineers through knowledge-sharing sessions on React + Zustand.
+**Tech Lead @ Cognizant** *(Feb 2022 – Aug 2025)*
+React.js SME across multiple teams. Owned frontend architecture decisions, built a shared custom hooks library and schema-driven form systems, and upskilled 10+ engineers on React state management and data flow.
 
-**Senior Engineer @ Napino Auto & Electronics** *(2.7 yrs)*
-Built a 40+ component internal library from scratch. Engineered themeable CSS-in-JS architecture for iOS and Android.
+**Senior Engineer @ Napino Auto & Electronics** *(Jun 2019 – Feb 2022)*
+Built a 40+ component internal library from scratch on a themeable CSS-in-JS architecture, cutting UI boilerplate by about 60%.
 
 ---
 
 ## 📬 Let's Connect
 
-[Portfolio](https://deepaksankhyan.com) · [LinkedIn](https://linkedin.com/in/deepak-sankhyan-359857106) · [sankhyan.deepak1@gmail.com](mailto:sankhyan.deepak1@gmail.com)
+[Portfolio](https://deepaksankhyan.com) · [LinkedIn](https://www.linkedin.com/in/deepaksankhyan91) · [X](https://x.com/Deepaksankhyan3) · [sankhyan.deepak1@gmail.com](mailto:sankhyan.deepak1@gmail.com)
 
-*Based in Jaipur, India · Open to remote & Gurugram*
+*Based in Jaipur, India · Open to remote & Gurugram · Open to agentic AI and full stack AI roles*
